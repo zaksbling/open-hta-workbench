@@ -1,0 +1,46 @@
+# Python bytecode, environments, and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Generated build outputs
+build/
+dist/
+
+# Node.js dependencies, caches, and framework outputs
+node_modules/
+.npm/
+.pnpm-store/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+.streamlit/secrets.toml
+
+# Local runtime data; keep versioned demo fixtures outside this directory
+/local-data/
+
+# OS files
+.DS_Store
+Thumbs.db
